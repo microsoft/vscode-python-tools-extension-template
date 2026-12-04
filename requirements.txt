@@ -25,9 +25,9 @@ packaging==26.3 \
     --hash=sha256:94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79 \
     --hash=sha256:d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c
     # via -r requirements.in
-pygls==2.1.1 \
-    --hash=sha256:1da03ba9053201bb337dcdd8d121df70feb2a91e1a0dcc74de5da79755b1a201 \
-    --hash=sha256:510a6dea2476177230c7d851125e5948efdf3fdb9ebfd8543fc434972f8faed4
+pygls==3.0.0 \
+    --hash=sha256:1d1402667a045a157d770be6581a06214e7fe6cd0d2e70da55a057209d548fca \
+    --hash=sha256:dc13873fda9b194120d5b0cb30491fdf77b2ff2b59632fd7f17b04b8814dbbd4
     # via -r requirements.in
 typing-extensions==4.15.0 \
     --hash=sha256:0cea48d173cc12fa28ecabc3b837ea3cf6f38c6d1136f85cbaaf598984861466 \
